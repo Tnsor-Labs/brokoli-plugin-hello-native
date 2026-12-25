@@ -17,7 +17,7 @@ func main() {
 	switch cmd {
 	case "spec":
 		emit(map[string]any{
-			"protocol_version": 1, "name": "example-hello-native", "version": "0.1.0",
+			"protocol_version": 1, "name": "example-hello-native", "version": "0.1.1",
 			"description": "A native hello-world source",
 			"node_types": []map[string]any{{"type": "source_hello_native", "kind": "source", "display_name": "Hello Native Source"}},
 		})
